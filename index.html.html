@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dokumentasi Kegiatan | SMAN 1 Wongsorejo</title>
+<style>
+:root{--navy:#102b52;--blue:#1769aa;--cyan:#20b8c9;--ink:#17263c;--muted:#6b7a90;--bg:#f3f7fc;--line:#e5edf6;--white:#fff;--shadow:0 14px 40px #17365d12}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,Segoe UI,Arial,sans-serif;background:var(--bg);color:var(--ink)}button,input,select,textarea{font:inherit}button{cursor:pointer}
+.topbar{background:linear-gradient(115deg,#0d2445,#145d99 65%,#19a8bb);color:white;padding:25px max(5vw,20px) 34px;position:relative;overflow:hidden}.topbar:after{content:"";position:absolute;width:360px;height:360px;border:1px solid #ffffff22;border-radius:50%;right:-90px;top:-190px;box-shadow:0 0 0 35px #ffffff0c,0 0 0 75px #ffffff08}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:18px;max-width:1250px;margin:auto;position:relative;z-index:1}.brand{display:flex;align-items:center;gap:13px}.logo{width:54px;height:54px;border-radius:16px;background:#ffffff20;border:1px solid #ffffff55;display:grid;place-items:center;font-weight:900;font-size:16px;letter-spacing:1px}.brand small{display:block;opacity:.78;letter-spacing:1.5px;font-size:10px}.brand strong{font-size:16px}.nav-actions{display:flex;gap:9px;flex-wrap:wrap}.hero{max-width:1250px;margin:40px auto 0;position:relative;z-index:1}.eyebrow{font-size:11px;letter-spacing:2px;text-transform:uppercase;color:#b8f5fa;font-weight:800}.hero h1{font-size:clamp(29px,5vw,48px);line-height:1.08;margin:10px 0 12px;max-width:700px}.hero p{color:#e0effb;max-width:620px;line-height:1.65;margin:0}.wrap{max-width:1250px;margin:0 auto;padding:0 20px}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:-22px;position:relative;z-index:2}.stat{background:white;border:1px solid var(--line);border-radius:17px;padding:18px 20px;box-shadow:var(--shadow)}.stat span{font-size:12px;color:var(--muted)}.stat strong{display:block;font-size:27px;color:var(--navy);margin-top:6px}.toolbar{display:flex;justify-content:space-between;align-items:center;gap:14px;margin:30px 0 18px;flex-wrap:wrap}.toolbar h2{margin:0;font-size:22px}.toolbar p{margin:5px 0 0;color:var(--muted);font-size:13px}.filters{display:flex;gap:9px;flex-wrap:wrap}.control{background:white;border:1px solid var(--line);border-radius:11px;padding:11px 13px;color:var(--ink);outline:none;min-height:42px}.search{min-width:min(280px,80vw)}.btn{border:0;border-radius:11px;padding:11px 15px;font-weight:700;display:inline-flex;align-items:center;gap:8px;justify-content:center}.primary{background:var(--blue);color:white}.primary:hover{background:#10588f}.soft{background:#eaf3fb;color:#14568d}.whitebtn{background:white;color:var(--navy)}.danger{background:#fff0f0;color:#b42318}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;padding-bottom:48px}.card{background:white;border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 7px 24px #18365a0a;transition:.2s}.card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}.photo{height:205px;background:linear-gradient(135deg,#dcecf8,#c5e9ed);position:relative;display:grid;place-items:center;overflow:hidden}.photo img{width:100%;height:100%;object-fit:cover}.placeholder{font-size:46px;opacity:.55}.pill{position:absolute;left:13px;top:13px;background:#ffffffed;color:#15578b;border-radius:30px;padding:6px 10px;font-size:11px;font-weight:800}.cardbody{padding:17px}.date{color:#1780a5;font-size:11px;font-weight:800;letter-spacing:.5px}.card h3{font-size:18px;line-height:1.3;margin:8px 0}.desc{font-size:13px;line-height:1.55;color:var(--muted);min-height:40px}.meta{display:flex;justify-content:space-between;gap:8px;color:var(--muted);font-size:11px;margin-top:15px;padding-top:13px;border-top:1px solid var(--line)}.cardfoot{display:flex;gap:8px;margin-top:14px}.cardfoot button{flex:1}.empty{grid-column:1/-1;text-align:center;background:white;padding:55px 20px;border:1px dashed #b9cadd;border-radius:18px;color:var(--muted)}footer{text-align:center;padding:25px;color:#7b8ba0;font-size:12px;border-top:1px solid var(--line);background:#fff}
+.modalback{position:fixed;inset:0;background:#0b1d34a8;z-index:10;display:none;align-items:center;justify-content:center;padding:18px}.modalback.show{display:flex}.modal{background:white;width:min(680px,100%);max-height:92vh;overflow:auto;border-radius:20px;box-shadow:0 25px 80px #0004}.modalhead{padding:20px 23px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center}.modalhead h3{margin:0}.x{border:0;background:#eef3f8;border-radius:9px;padding:7px 11px}.modalcontent{padding:22px}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.field{display:flex;flex-direction:column;gap:7px}.field.full{grid-column:1/-1}.field label{font-size:12px;font-weight:800;color:#40536b}.field input,.field select,.field textarea{width:100%;border:1px solid #dce5ef;border-radius:10px;padding:11px;outline:none;background:white}.field textarea{min-height:90px;resize:vertical}.hint{font-size:11px;color:var(--muted)}.modalactions{display:flex;justify-content:flex-end;gap:9px;margin-top:20px}.detailimg{width:100%;max-height:320px;object-fit:cover;border-radius:13px;margin-bottom:16px}.detailtext{line-height:1.7;color:#52647a;white-space:pre-wrap}.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#142e4e;color:white;padding:12px 18px;border-radius:12px;z-index:20;display:none;box-shadow:var(--shadow);font-size:13px}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,1fr)}.stats{grid-template-columns:repeat(2,1fr)}}@media(max-width:600px){.grid{grid-template-columns:1fr}.stats{gap:9px}.stat{padding:14px}.stat strong{font-size:23px}.nav{align-items:flex-start}.brand strong{font-size:13px}.nav-actions .btn{padding:9px}.hero{margin-top:30px}.formgrid{grid-template-columns:1fr}.field.full{grid-column:auto}.toolbar{align-items:flex-start}.filters{width:100%}.search{flex:1;min-width:0}}
+</style>
+</head>
+<body>
+<header class="topbar">
+ <div class="nav">
+  <div class="brand"><div class="logo" id="brandLogo">S1W</div><div><small>PORTAL DOKUMENTASI SEKOLAH</small><strong>SMAN 1 WONGSOREJO</strong></div></div>
+  <div class="nav-actions">
+   <button class="btn whitebtn" onclick="document.getElementById('logoInput').click()">＋ Logo Sekolah</button>
+   <button class="btn whitebtn" onclick="openForm()">＋ Tambah Kegiatan</button>
+  </div>
+ </div>
+ <div class="hero"><div class="eyebrow">Arsip • Inspirasi • Prestasi</div><h1>Dokumentasi Kegiatan<br>Sekolah</h1><p>Ruang digital untuk menyimpan, mengelola, dan menampilkan setiap momen kegiatan, karya, serta prestasi keluarga besar SMAN 1 Wongsorejo.</p></div>
+</header>
+<main class="wrap">
+ <section class="stats">
+  <div class="stat"><span>Total dokumentasi</span><strong id="statTotal">0</strong></div>
+  <div class="stat"><span>Kategori kegiatan</span><strong id="statCategory">0</strong></div>
+  <div class="stat"><span>Tahun dokumentasi</span><strong id="statYear">0</strong></div>
+  <div class="stat"><span>Foto tersimpan</span><strong id="statPhotos">0</strong></div>
+ </section>
+ <div class="toolbar"><div><h2>Galeri Kegiatan</h2><p>Jelajahi dokumentasi kegiatan sekolah.</p></div>
+  <div class="filters"><input id="search" class="control search" placeholder="Cari kegiatan..." oninput="render()">
+   <select id="categoryFilter" class="control" onchange="render()"><option value="">Semua kategori</option></select>
+   <select id="yearFilter" class="control" onchange="render()"><option value="">Semua tahun</option></select>
+   <button class="btn soft" onclick="exportData()">⇩ Ekspor</button>
+   <button class="btn soft" onclick="document.getElementById('importInput').click()">⇧ Impor</button>
+  </div>
+ </div>
+ <section class="grid" id="gallery"></section>
+</main>
+<footer>© <span id="yearNow"></span> SMAN 1 WONGSOREJO · Portal Dokumentasi Kegiatan Sekolah<br><span style="opacity:.85;font-weight:700;color:#1769aa">Powered by Ramadhan</span><br><span style="opacity:.7">Data disimpan pada browser/perangkat ini.</span></footer>
+<input type="file" id="logoInput" accept="image/*" hidden onchange="uploadLogo(event)">
+<input type="file" id="importInput" accept=".json,application/json" hidden onchange="importData(event)">
+<div class="modalback" id="formModal"><div class="modal"><div class="modalhead"><h3 id="formTitle">Tambah Dokumentasi</h3><button class="x" onclick="closeModal('formModal')">✕</button></div><div class="modalcontent">
+<form id="activityForm" onsubmit="saveActivity(event)"><input type="hidden" id="editId">
+<div class="formgrid">
+ <div class="field full"><label>Nama kegiatan *</label><input id="fTitle" required placeholder="Contoh: Khotmil Al-Qur'an"></div>
+ <div class="field"><label>Tanggal kegiatan *</label><input id="fDate" type="date" required></div>
+ <div class="field"><label>Kategori *</label><select id="fCategory" required><option value="">Pilih kategori</option><option>Akademik</option><option>Keagamaan</option><option>Kesiswaan</option><option>Olahraga</option><option>Prestasi</option><option>Upacara & Peringatan</option><option>Lingkungan</option><option>Lainnya</option></select></div>
+ <div class="field"><label>Lokasi</label><input id="fLocation" placeholder="Contoh: Aula sekolah"></div>
+ <div class="field"><label>Penanggung jawab</label><input id="fPerson" placeholder="Nama panitia/pembina"></div>
+ <div class="field full"><label>Deskripsi kegiatan</label><textarea id="fDesc" placeholder="Tuliskan ringkasan kegiatan, peserta, tujuan, dan hasil..."></textarea></div>
+ <div class="field full"><label>Foto dokumentasi</label><input id="fImage" type="file" accept="image/*"><span class="hint">Pilih satu foto. Disarankan ukuran file di bawah 2 MB agar penyimpanan browser tidak cepat penuh.</span><div id="currentImage" class="hint"></div></div>
+</div><div class="modalactions"><button type="button" class="btn soft" onclick="closeModal('formModal')">Batal</button><button class="btn primary" type="submit">Simpan Dokumentasi</button></div></form>
+</div></div></div>
+<div class="modalback" id="detailModal"><div class="modal"><div class="modalhead"><h3>Detail Kegiatan</h3><button class="x" onclick="closeModal('detailModal')">✕</button></div><div class="modalcontent" id="detailContent"></div></div></div>
+<div class="toast" id="toast"></div>
+<script>
+const KEY='sman1wongsorejo_documentasi_v1', LOGO='sman1wongsorejo_logo_v1';
+let activities=JSON.parse(localStorage.getItem(KEY)||'[]'), editImage=null;
+const samples=[
+ {id:'sample1',title:'Khotmil Al-Qur’an',date:'2026-12-17',category:'Keagamaan',location:'Aula dan Mushola SMAN 1 Wongsorejo',person:'Panitia kegiatan',desc:'Kegiatan khotmil Al-Qur’an sebagai upaya meningkatkan keimanan, kebersamaan, dan pembiasaan nilai-nilai religius di lingkungan sekolah.',image:''},
+ {id:'sample2',title:'Jumat Bersih',date:'2026-11-27',category:'Lingkungan',location:'Lingkungan sekolah',person:'Warga sekolah',desc:'Kegiatan menjaga kebersihan dan kenyamanan lingkungan sekolah melalui kerja bakti bersama.',image:''},
+ {id:'sample3',title:'Peringatan Hari Guru Nasional 2026',date:'2026-11-25',category:'Upacara & Peringatan',location:'SMAN 1 Wongsorejo',person:'Panitia sekolah',desc:'Apresiasi dan penghormatan kepada seluruh guru atas dedikasi dalam mendidik generasi penerus bangsa.',image:''},
+ {id:'sample4',title:'Prestasi Siswa SMANJO',date:'2026-10-20',category:'Prestasi',location:'Banyuwangi',person:'Pembina ekstrakurikuler',desc:'Dokumentasi pencapaian dan partisipasi peserta didik dalam kegiatan kompetisi dan pengembangan bakat.',image:''}
+];
+if(!activities.length){activities=samples;saveStore()}
+function saveStore(){try{localStorage.setItem(KEY,JSON.stringify(activities))}catch(e){toast('Penyimpanan penuh. Ekspor data dan kurangi ukuran foto.');}}
+function esc(s=''){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function fmt(d){if(!d)return '-';return new Date(d+'T00:00:00').toLocaleDateString('id-ID',{day:'numeric',month:'long',year:'numeric'})}
+function toast(t){let el=document.getElementById('toast');el.textContent=t;el.style.display='block';setTimeout(()=>el.style.display='none',2600)}
+function render(){
+ const q=document.getElementById('search').value.toLowerCase(),cat=document.getElementById('categoryFilter').value,yr=document.getElementById('yearFilter').value;
+ const cats=[...new Set(activities.map(a=>a.category).filter(Boolean))].sort(),years=[...new Set(activities.map(a=>a.date?.slice(0,4)).filter(Boolean))].sort().reverse();
+ const cf=document.getElementById('categoryFilter'),yf=document.getElementById('yearFilter');
+ const oldc=cf.value,oldy=yf.value;cf.innerHTML='<option value="">Semua kategori</option>'+cats.map(x=>`<option>${esc(x)}</option>`).join('');yf.innerHTML='<option value="">Semua tahun</option>'+years.map(x=>`<option>${x}</option>`).join('');cf.value=cats.includes(oldc)?oldc:'';yf.value=years.includes(oldy)?oldy:'';
+ const filtered=activities.filter(a=>(!q||(a.title+' '+a.desc+' '+a.location+' '+a.category).toLowerCase().includes(q))&&(!cat||a.category===cat)&&(!yr||a.date?.startsWith(yr))).sort((a,b)=>(b.date||'').localeCompare(a.date||''));
+ document.getElementById('gallery').innerHTML=filtered.length?filtered.map(a=>`<article class="card"><div class="photo">${a.image?`<img src="${a.image}" alt="${esc(a.title)}">`:'<div class="placeholder">📸</div>'}<span class="pill">${esc(a.category||'Kegiatan')}</span></div><div class="cardbody"><div class="date">${fmt(a.date)}</div><h3>${esc(a.title)}</h3><div class="desc">${esc(a.desc||'Belum ada deskripsi kegiatan.')}</div><div class="meta"><span>📍 ${esc(a.location||'Lokasi tidak dicantumkan')}</span><span>▣ ${a.image?'Ada foto':'Tanpa foto'}</span></div><div class="cardfoot"><button class="btn soft" onclick="showDetail('${a.id}')">Lihat detail</button><button class="btn soft" onclick="editActivity('${a.id}')">Edit</button><button class="btn danger" onclick="deleteActivity('${a.id}')">Hapus</button></div></div></article>`).join(''):'<div class="empty"><div style="font-size:38px">🗂️</div><h3>Dokumentasi belum ditemukan</h3><p>Coba ubah kata kunci atau tambahkan dokumentasi kegiatan baru.</p><button class="btn primary" onclick="openForm()">＋ Tambah Kegiatan</button></div>';
+ document.getElementById('statTotal').textContent=activities.length;document.getElementById('statCategory').textContent=cats.length;document.getElementById('statYear').textContent=years.length;document.getElementById('statPhotos').textContent=activities.filter(a=>a.image).length;
+}
+function openForm(){document.getElementById('activityForm').reset();document.getElementById('editId').value='';document.getElementById('formTitle').textContent='Tambah Dokumentasi';document.getElementById('currentImage').textContent='';editImage=null;document.getElementById('formModal').classList.add('show')}
+function closeModal(id){document.getElementById(id).classList.remove('show')}
+function saveActivity(e){e.preventDefault();let id=document.getElementById('editId').value,old=activities.find(a=>a.id===id);let file=document.getElementById('fImage').files[0];const apply=image=>{let a={id:id||'act_'+Date.now(),title:document.getElementById('fTitle').value.trim(),date:document.getElementById('fDate').value,category:document.getElementById('fCategory').value,location:document.getElementById('fLocation').value.trim(),person:document.getElementById('fPerson').value.trim(),desc:document.getElementById('fDesc').value.trim(),image:image??old?.image??''};if(old)activities=activities.map(x=>x.id===id?a:x);else activities.push(a);saveStore();render();closeModal('formModal');toast(old?'Dokumentasi berhasil diperbarui.':'Dokumentasi berhasil ditambahkan.')};if(file){if(file.size>2.5*1024*1024){toast('Foto terlalu besar. Maksimal 2,5 MB.');return}let r=new FileReader();r.onload=()=>apply(r.result);r.readAsDataURL(file)}else apply(old?.image||'')}
+function editActivity(id){let a=activities.find(x=>x.id===id);if(!a)return;openForm();document.getElementById('editId').value=id;document.getElementById('formTitle').textContent='Edit Dokumentasi';for(let [k,v] of Object.entries({fTitle:a.title,fDate:a.date,fCategory:a.category,fLocation:a.location,fPerson:a.person,fDesc:a.desc}))document.getElementById(k).value=v||'';document.getElementById('currentImage').textContent=a.image?'Foto saat ini tersimpan. Unggah foto baru jika ingin mengganti.':'Belum ada foto.'}
+function deleteActivity(id){let a=activities.find(x=>x.id===id);if(a&&confirm(`Hapus dokumentasi "${a.title}"?`)){activities=activities.filter(x=>x.id!==id);saveStore();render();toast('Dokumentasi dihapus.')}}
+function showDetail(id){let a=activities.find(x=>x.id===id);if(!a)return;document.getElementById('detailContent').innerHTML=`${a.image?`<img class="detailimg" src="${a.image}">`:''}<div class="date">${fmt(a.date)} · ${esc(a.category)}</div><h2>${esc(a.title)}</h2><p class="detailtext">${esc(a.desc||'Belum ada deskripsi.')}</p><p><b>Lokasi:</b> ${esc(a.location||'-')}<br><b>Penanggung jawab:</b> ${esc(a.person||'-')}</p><button class="btn primary" onclick="window.print()">Cetak detail</button>`;document.getElementById('detailModal').classList.add('show')}
+function exportData(){let blob=new Blob([JSON.stringify({school:'SMAN 1 WONGSOREJO',exportedAt:new Date().toISOString(),activities},null,2)],{type:'application/json'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='backup-dokumentasi-sman1-wongsorejo.json';a.click();URL.revokeObjectURL(url);toast('Data berhasil diekspor.')}
+function importData(e){let f=e.target.files[0];if(!f)return;let r=new FileReader();r.onload=()=>{try{let d=JSON.parse(r.result),arr=Array.isArray(d)?d:d.activities;if(!Array.isArray(arr))throw Error();if(confirm(`Impor ${arr.length} dokumentasi? Data yang memiliki ID sama akan diperbarui.`)){let map=new Map(activities.map(a=>[a.id,a]));arr.forEach(a=>{if(!a.id)a.id='imp_'+Date.now()+'_'+Math.random().toString(36).slice(2);map.set(a.id,a)});activities=[...map.values()];saveStore();render();toast('Impor data berhasil.')}}catch(err){toast('File JSON tidak valid.')}e.target.value=''};r.readAsText(f)}
+function uploadLogo(e){let f=e.target.files[0];if(!f)return;if(f.size>2*1024*1024){toast('Logo maksimal 2 MB.');return}let r=new FileReader();r.onload=()=>{localStorage.setItem(LOGO,r.result);setLogo()};r.readAsDataURL(f)}
+function setLogo(){let v=localStorage.getItem(LOGO),el=document.getElementById('brandLogo');el.innerHTML=v?`<img src="${v}" style="width:100%;height:100%;object-fit:contain;border-radius:12px">`:'S1W'}
+document.getElementById('yearNow').textContent=new Date().getFullYear();setLogo();render();
+</script>
+</body></html>
